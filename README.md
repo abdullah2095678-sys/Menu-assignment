@@ -1,0 +1,2 @@
+# Menu-assignment
+Japanese store
